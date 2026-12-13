@@ -45,7 +45,7 @@ site-nav, site-header { display: contents; }
     margin-top: 8rem;
 }
 
-.content p { margin: 0; }
+.content p { margin: 0; font-size: .9375rem; }
 .content, .container { padding-top: 1.6em; }
 .content { overflow-wrap: break-word; }
 a { color: inherit; }
@@ -58,7 +58,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
     right: calc(50% + var(--desktop-nav-right-offset));
     text-align: left;
 }
-.site-nav ul { list-style: none; padding: 0; margin: 0; }
+.site-nav ul { font-size: .9375rem; list-style: none; padding: 0; margin: 0; }
 .site-nav a { color: #00000070; text-decoration: none; }
 .site-nav a[aria-current="page"] { color: #000; }
 .site-nav a:hover { text-decoration: underline; }
